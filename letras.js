@@ -15,7 +15,7 @@
 // ============================================================
 
 // Links y próxima fecha: lo que queda vacío "" no se muestra.
-const INSTAGRAM = "";   // ej: "https://www.instagram.com/usuario"
+const INSTAGRAM = "https://www.instagram.com/lunas_demercurio/";   // ej: "https://www.instagram.com/usuario"
 const SPOTIFY   = "";   // ej: "https://open.spotify.com/artist/..."
 const FECHA     = "";   // ej: "Sábado 20 de marzo, Juana de Arco, Cañuelas"
 
