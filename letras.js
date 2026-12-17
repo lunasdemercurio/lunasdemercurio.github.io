@@ -16,7 +16,7 @@
 
 // Links y próxima fecha: lo que queda vacío "" no se muestra.
 const INSTAGRAM = "https://www.instagram.com/lunas_demercurio/";   // ej: "https://www.instagram.com/usuario"
-const SPOTIFY   = "";   // ej: "https://open.spotify.com/artist/..."
+const SPOTIFY   = "https://open.spotify.com/intl-es/artist/5kpbRLDilURlRhG5TiGIod?si=u2sCyjtqS4usakWhkflqYw";   // ej: "https://open.spotify.com/artist/..."
 const FECHA     = "";   // ej: "Sábado 20 de marzo, Juana de Arco, Cañuelas"
 
 const LETRAS = String.raw`
